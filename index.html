@@ -1,0 +1,154 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multilingual Flashcards</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <div class="left">
+            <img class="title-icon" src="assets/icc.png">
+            <h2 class="title">Py.FLASH</h2>
+        </div>
+        <div class="right">
+            <div class="lan">
+                <select class="lan-btn" name="language">
+                    <option value="en">English</option>
+                    <option value="es">Español</option>
+                    <option value="hi">हिंदी</option>
+                    <option value="ta">தமிழ்</option>
+                </select>
+            </div>
+            <div class="theme">
+                <button class="theme-btn" onclick="theme();">Theme</button>
+            </div>
+        </div>
+    </header>
+    <div class="main">
+        <h2>Your destination to learn Python</h2>
+        <div class="body-grid">
+            <p id="front">
+                
+            </p><br>
+            <div id="back">
+           
+            </div><br>
+            <div id="activeCardButtons">
+                <button id="prev" onclick="prevCard();">
+                    Previous Card
+                </button>
+                <button id="flip" onclick="flash();">
+                    Flip
+                </button>
+                <button id="next" onclick="nextCard();">Next Card</button>
+            </div>
+        </div>
+     
+        <div id="progress">
+            <h3>Progress Tracking</h3>
+            <p>Correct Answers: <span id="correctCount">0</span></p>
+            <p>Flips: <span id="flipCount">0</span></p>
+        </div>
+        
+        <div id="formContainer">
+            <form id="cardForm">
+                <input id="newTerm" type="text" placeholder="Enter the new term" onkeydown="if(event.keyCode==13) document.getElementById('newDef').focus()">
+                <input id="newDef" type="text" placeholder="Enter the definition" onkeydown="if(event.keyCode==13) cardAdd()">
+                <br>
+                <input id="submit" type="button" value="add it to the deck!" onClick="cardAdd()">
+                <br>
+                <input id="clearDeck" type="button" value="Click HERE to clear the deck!" onClick="emptyDeck()">
+            </form>
+        </div>
+    </div>
+    <footer class="footer">
+    </footer>
+    <script>
+        function theme() {
+            let elmnt = document.body;
+            elmnt.classList.toggle("dark-mode");
+        }
+    </script>
+    <script src="app.js"></script>
+</body>
+
+</html>
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multilingual Flashcards</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <div class="left">
+            <img class="title-icon" src="assets/icc.png">
+            <h2 class="title">Py.FLASH</h2>
+        </div>
+        <div class="right">
+            <div class="lan">
+                <select class="lan-btn" name="language" onchange="changeLanguage()">
+                    <option value="en">English</option>
+                    <option value="es">Español</option>
+                    <option value="hi">हिंदी</option>
+                    <option value="ta">தமிழ்</option>
+                </select>
+            </div>
+            <div class="theme">
+                <button class="theme-btn" onclick="theme();">Theme</button>
+            </div>
+        </div>
+    </header>
+    <div class="main">
+        <h2>Your destination to learn Python</h2>
+        <div class="body-grid">
+            <p id="front"></p><br>
+            <div id="back"></div><br>
+            <div id="activeCardButtons">
+                <button id="prev" onclick="prevCard();"></button>
+                <button id="flip" onclick="flash();"></button>
+                <button id="next" onclick="nextCard();"></button>
+            </div>
+        </div>
+     
+        <div id="progress">
+            <h3>Progress Tracking</h3>
+            <p>Correct Answers: <span id="correctCount">0</span></p>
+            <p>Flips: <span id="flipCount">0</span></p>
+        </div>
+        
+        <div id="formContainer">
+            <form id="cardForm">
+                <input id="newTerm" type="text" placeholder="Enter the new term" onkeydown="if(event.keyCode==13) document.getElementById('newDef').focus()">
+                <input id="newDef" type="text" placeholder="Enter the definition" onkeydown="if(event.keyCode==13) cardAdd()">
+                <br>
+                <input id="submit" type="button" value="add it to the deck!" onClick="cardAdd()">
+                <br>
+                <input id="clearDeck" type="button" value="Click HERE to clear the deck!" onClick="emptyDeck()">
+            </form>
+        </div>
+    </div>
+    <footer class="footer">
+    </footer>
+    <script>
+        function theme() {
+            let elmnt = document.body;
+            elmnt.classList.toggle("dark-mode");
+        }
+    </script>
+    <script src="app.js"></script>
+</body>
+
+</html> -->
+

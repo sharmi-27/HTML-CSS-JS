@@ -1,0 +1,236 @@
+/* Global Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #380964;
+    margin: 0;
+    padding: 0;
+    
+}
+
+header {
+   background-color: #c7ebe7;
+    width: 100%;
+    display: flex;
+    /* color: #380964; */
+    align-items: center;
+    height: 60px;
+    margin-bottom: 20px;
+    justify-content: space-between;
+}
+.left{
+    display: flex;
+    width:180px;
+    
+   
+}
+.title-icon{
+    margin-top: 20px;
+    width: 35px;
+    height: 35px;
+    display: flex;
+}
+.title{
+    margin-left: 7px;
+    font-weight: 700;
+    font-family:cursive;
+    text-align: center;
+}
+.right{
+    width: 250px;
+    display: flex;
+   
+    justify-content: space-between;
+}
+.lan-btn,.theme-btn{
+    border: none;
+    padding: 10px;
+    font-family: cursive;
+    font-weight: 500;
+    border-radius: 50px;
+    box-shadow: 2px gray;
+}
+.lan-btn{
+    background-color: #a377cc;
+    color: #ffffff;
+    cursor: pointer;
+}
+.dark-mode {
+    background-color: rgb(39, 40, 44);
+    color: white;
+  }
+.theme-btn{
+    background-color: black;
+    color: #ffffff;
+    cursor: pointer;
+}
+.theme-btn:hover{
+    background-color: #847c7c;
+}
+.lan{
+    margin-right: 2px;
+}
+.theme{
+    margin-right: 15px;
+    
+}
+.main{
+     /* background-color: #cadefc; */
+    width:80%;
+    height: 600px;
+    margin-left:150px;
+    justify-items: center;
+    align-content: center;
+    border-radius: 30px;
+    
+    
+}
+.body-grid{
+    border: 1px solid rgb(144, 135, 197);
+    align-content: center;
+    background-color: rgb(233, 240, 240); 
+    border-radius: 40px;
+    width: 70%;
+    height: 350px;
+    justify-items: center;
+}
+#activeCardButtons{
+    margin-top: 30px;
+    
+}
+
+#prev,#flip,#next{
+    border:none;
+    background-color:#cca8e9;
+    border-radius: 25px;
+    padding: 10px;
+    margin-left: 15px;
+    box-shadow: 4px 4px rgb(142, 125, 142);
+}
+#prev:hover{
+    cursor: pointer;
+    border: 1px solid black;
+}
+#flip:hover{
+    cursor: pointer;
+    border: 1px solid black;
+}
+#next:hover{
+    cursor: pointer;
+    border: 1px solid black;
+    
+}
+#flip{
+   width:70px;
+}
+#formContainer{
+    margin-top: 20px;
+    display:flex;
+    
+    
+}
+
+#newTerm,#newDef,#submit,#clearDeck{
+    border:none;
+    padding: 5px;
+    display: flex;
+    font-family: cursive;
+    justify-content:  center;
+    
+}
+#newTerm,#newDef{
+    width: 300px;
+    margin-bottom: 7px;
+    border-radius: 5px;
+    border: 1px solid gray;
+}
+#submit,#clearDeck{
+    border-radius: 2px;
+   margin-left: 55px; 
+   background-color: rgb(84, 78, 78);
+   color: #ffffff;
+   font-weight: bold;
+   cursor: pointer;
+   box-shadow: 3px 3px grey;
+}
+#submit{
+    margin-left:90px;
+}
+#front,#back{
+    padding: 20px;
+    font-family: cursive;
+    font-size: larger;
+    height: 60px;
+    width: 300px;
+    align-items: center;
+    text-align: center;
+    border-radius: 5px;
+    color: #040404;
+}
+#back{
+    background-color: rgb(107, 172, 150);
+    box-shadow: 2px 2px #040404;
+}
+
+
+#progress {
+    background: linear-gradient(135deg, #f4f4f9, #e0e7ff);
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    max-width: 300px;
+    margin: 20px auto;
+    font-family: 'Arial', sans-serif;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#progress:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+#progress h3 {
+    color: #2c3e50;
+    font-size: 1.5em;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    animation: colorShift 5s infinite alternate;
+}
+
+@keyframes colorShift {
+    0% { color: #2c3e50; }
+    50% { color: #3498db; }
+    100% { color: #e74c3c; }
+}
+
+#progress p {
+    color: #555;
+    font-size: 1.1em;
+    margin: 15px 0;
+    transition: color 0.3s ease;
+}
+
+#progress p:hover {
+    color: #2c3e50;
+}
+
+.count {
+    font-weight: bold;
+    color: #fff;
+    font-size: 1.2em;
+    background: linear-gradient(135deg, #3498db, #e74c3c);
+    padding: 8px 15px;
+    border-radius: 8px;
+    display: inline-block;
+    margin-left: 5px;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
